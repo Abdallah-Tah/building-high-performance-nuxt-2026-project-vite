@@ -1,0 +1,3 @@
+## Project Structure
+
+Once we set up our Nuxt 2026 project, it will have the following structure:

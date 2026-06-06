@@ -1,0 +1,1 @@
+Then configure Tailwind CSS by adding the following content to the `tailwind.config.js` file:

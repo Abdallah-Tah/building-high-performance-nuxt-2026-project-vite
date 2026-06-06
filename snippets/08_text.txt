@@ -1,0 +1,9 @@
+### Explanation
+
+By installing Vite and configuring it in `nuxt.config.js`, we enable Vite as the build tool for our Nuxt project. This setup allows us to leverage Vite's fast hot module replacement (HMR) and optimized builds.
+
+## Step 3: Create Your First Page
+
+Nuxt uses a file-based routing system, which means you can create a new page by simply adding a file to the `pages` directory.
+
+Create a new file `pages/index.vue` with the following content:

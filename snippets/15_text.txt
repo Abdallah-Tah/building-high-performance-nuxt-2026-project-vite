@@ -1,0 +1,7 @@
+### Explanation
+
+By installing and configuring Tailwind CSS, you can utilize utility-first styling in your Nuxt application. The configuration ensures that Tailwind processes all your component files for classes.
+
+## Step 6: Deploy Your Application
+
+To deploy your Nuxt 2026 application, you need to build it for production. Run the following command:

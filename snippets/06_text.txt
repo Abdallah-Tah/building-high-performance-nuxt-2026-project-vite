@@ -1,0 +1,9 @@
+Follow the prompts to configure your project. Make sure to select Vite as the build tool when prompted.
+
+### Explanation
+
+The `npx create-nuxt-app@next` command initializes a new Nuxt project using the latest version of the create-nuxt-app tool. By specifying `@next`, we ensure that we're using the latest features, including Vite integration.
+
+## Step 2: Install and Configure Vite
+
+Once the project is created, navigate into the project directory and install Vite as a development dependency.

@@ -1,0 +1,5 @@
+### Explanation
+
+This simple Vue component serves as the homepage of your application. By placing it in the `pages` directory, Nuxt automatically creates a route for it. The `<style scoped>` block ensures that the styles apply only to this component.
+
+Now you have a basic Nuxt 2026 project set up with Vite as the build tool, and you've created your first page. In the next steps, we'll explore more advanced configurations and features.

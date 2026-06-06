@@ -1,0 +1,11 @@
+This command generates a `dist` directory containing your production-ready application. You can deploy this directory to any static hosting service, such as Vercel, Netlify, or AWS S3.
+
+### Explanation
+
+Building your project optimizes the application for performance, including minifying the code and pre-rendering pages.
+
+## Complete Working Example
+
+Here's a summary of the key files in your project:
+
+### `nuxt.config.js`

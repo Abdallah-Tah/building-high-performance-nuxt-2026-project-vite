@@ -1,0 +1,7 @@
+### Explanation
+
+This setup creates a simple Vuex store with a `counter` state, a mutation to increment the counter, and an action that commits the mutation. Nuxt automatically recognizes the `store` directory and initializes Vuex for you.
+
+## Step 5: Integrate Tailwind CSS
+
+To enhance the styling of your application, you can integrate Tailwind CSS. First, install Tailwind CSS and its dependencies.
